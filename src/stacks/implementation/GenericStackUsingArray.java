@@ -1,4 +1,4 @@
-package stacks;
+package stacks.implementation;
 
 @SuppressWarnings("unchecked")
 class Stack<T> {

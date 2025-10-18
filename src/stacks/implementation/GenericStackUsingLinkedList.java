@@ -1,7 +1,5 @@
-package stacks;
+package stacks.implementation;
 
-
-import java.util.NoSuchElementException;
 
 class Node<T> {
     public T data;
